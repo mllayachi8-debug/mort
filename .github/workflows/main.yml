@@ -1,0 +1,12 @@
+name: Green Check
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  success:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Success
+        run: echo "Tout fonctionne !"
