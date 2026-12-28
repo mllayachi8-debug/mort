@@ -1,0 +1,5 @@
+name: MortAAccomplir
+version: '1.0'
+main: mac.Main
+bootstrapper: mac.Boot
+api-version: '1.21.11'

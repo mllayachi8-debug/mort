@@ -1,0 +1,110 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "☠ MORT À ACCOMPLIR ☠",
+  "color": "gold",
+  "bold": true
+ },
+ "external_title": {
+  "text": "☠ Mort à accomplir",
+  "color": "gold",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:totem_of_undying"
+   },
+   "show_tooltip": false
+  },
+  {
+   "type": "minecraft:plain_message",
+   "contents": {
+    "text": "Sois le premier à mourir de chaque façon. Chaque mort ne peut être volée qu’une fois.",
+    "color": "gray"
+   },
+   "width": 310
+  }
+ ],
+ "columns": 2,
+ "pause": false,
+ "actions": [
+  {
+   "label": {
+    "text": "● 1 point",
+    "color": "green",
+    "bold": true
+   },
+   "width": 150,
+   "action": {
+    "type": "run_command",
+    "command": "/morts 1"
+   }
+  },
+  {
+   "label": {
+    "text": "● 2 points",
+    "color": "yellow",
+    "bold": true
+   },
+   "width": 150,
+   "action": {
+    "type": "run_command",
+    "command": "/morts 2"
+   }
+  },
+  {
+   "label": {
+    "text": "● 3 points",
+    "color": "#FF8800",
+    "bold": true
+   },
+   "width": 150,
+   "action": {
+    "type": "run_command",
+    "command": "/morts 3"
+   }
+  },
+  {
+   "label": {
+    "text": "● 5 points",
+    "color": "red",
+    "bold": true
+   },
+   "width": 150,
+   "action": {
+    "type": "run_command",
+    "command": "/morts 5"
+   }
+  },
+  {
+   "label": {
+    "text": "✦ Mort ultime",
+    "color": "dark_purple",
+    "bold": true
+   },
+   "width": 150,
+   "action": {
+    "type": "run_command",
+    "command": "/morts 25"
+   }
+  },
+  {
+   "label": {
+    "text": "★ Mes points",
+    "color": "aqua",
+    "bold": true
+   },
+   "width": 150,
+   "action": {
+    "type": "run_command",
+    "command": "/morts moi"
+   }
+  }
+ ],
+ "exit_action": {
+  "label": "Retour",
+  "width": 200
+ }
+}
